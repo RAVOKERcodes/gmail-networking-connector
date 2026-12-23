@@ -1,0 +1,6 @@
+credentials.json
+token.json
+networking.db*
+*.csv
+.venv/
+__pycache__/
